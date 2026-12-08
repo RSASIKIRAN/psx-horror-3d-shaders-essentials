@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://addons/psx_horror_shaders_essentials/Shaders/PostFX/post_ps1_ordered_dither.gdshader" id="1"]
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/color_steps = 4.0
+shader_parameter/dither_strength = 1.0
+shader_parameter/pixel_scale = 4.0

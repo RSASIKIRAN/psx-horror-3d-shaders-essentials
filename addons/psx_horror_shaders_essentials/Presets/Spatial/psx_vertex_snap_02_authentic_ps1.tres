@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://addons/psx_horror_shaders_essentials/Shaders/Spatial/psx_vertex_snap.gdshader" id="1"]
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/snap_resolution = 160.0
+shader_parameter/jitter_strength = 1.0
+shader_parameter/base_color = Color(0.68, 0.72, 0.66, 1)

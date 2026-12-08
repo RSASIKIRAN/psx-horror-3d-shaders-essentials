@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://addons/psx_horror_shaders_essentials/Shaders/Sky/sky_psx_bloodmoon_void.gdshader" id="1"]
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/sky_top = Color(0.03, 0.05, 0.12, 1)
+shader_parameter/horizon_col = Color(0.14, 0.18, 0.25, 1)
+shader_parameter/moon_col = Color(0.95, 0.9, 0.75, 1)

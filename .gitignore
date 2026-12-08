@@ -1,0 +1,6 @@
+.godot/
+*.import
+Thumbs.db
+.DS_Store
+__pycache__/
+_qa_test/

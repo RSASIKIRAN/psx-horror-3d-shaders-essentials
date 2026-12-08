@@ -50,5 +50,5 @@ Looking to expand your PSX / retro horror project? Explore our companion asset p
 - **[PSX Survival Horror Weapons, FP Arms & Pickups](https://skcircuitlab.itch.io/psx-survival-horror-weapons-fp-arms-and-pickups)** — Low-poly first-person weapons, rigged arms, and horror inventory pickups.
 - **[PSX Survival Horror Cursed Ward & Stalker Kit](https://skcircuitlab.itch.io/psx-survival-horror-cursed-ward-stalker-kit-blend-fbx-glb)** — Modular horror hospital environments and stalker monster models (`.blend` / `.fbx` / `.glb`).
 - **[PSX Horror Dungeon Synth Adaptive Music Vault](https://skcircuitlab.itch.io/psx-horror-dungeon-synth-adaptive-music-vault-wav-ogg-mp3-godot-4)** — Loopable retro horror tracks and Godot 4 adaptive audio stems.
-- **[The 100 Essential Godot 4 Shaders VFX Suite](https://skcircuitlab.itch.io/the-100-essential-godot-4-shaders-vfx-suite)** — 100 Godot 4 shaders & VFX presets for sprites, UI, dissolve, CRT, and stylized effects.
+- **[Godot 4 2D Shaders — 25 Programs + 80 Presets](https://skcircuitlab.itch.io/the-100-essential-godot-4-shaders-vfx-suite)** — 25 Godot 4 2D `.gdshader` programs and 80 ready-to-use `.tres` VFX presets.
 - **Full Studio Catalog:** https://skcircuitlab.itch.io/
